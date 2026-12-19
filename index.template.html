@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en-ZA" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Môreson | Miss Molly Cap Classique from Franschhoek, delivered across South Africa</title>
+<meta name="description" content="Môreson is a family wine farm in Franschhoek and the home of Miss Molly Cap Classique. Order Bubbly, Petit Rosé and Blanc de Blancs by the case, delivered anywhere in South Africa.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://moreson.co.za/">
+<meta name="theme-color" content="#0d0507">
+<meta property="og:title" content="Môreson | Home of Miss Molly Cap Classique">
+<meta property="og:description" content="Fine wine from Franschhoek that refuses to take life too seriously.">
+<meta property="og:image" content="{{BASE}}assets/img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/icon.png">
+<link rel="preload" href="assets/fonts/title.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css?v={{V}}">
+<link rel="stylesheet" href="assets/css/site.css?v={{V}}">
+<script>
+(function(h){h.className='';var q=location.search,r=matchMedia('(prefers-reduced-motion: reduce)').matches||/still/.test(q);
+h.classList.add(r?'still':'motion');var a;try{a=localStorage.getItem('moreson18')}catch(e){}
+if(a!=='1'&&!/adult/.test(q))h.classList.add('gated')})(document.documentElement)
+</script>
+<script type="application/ld+json">{{LD}}</script>
+</head>
+<body>
+<a class="skip" href="#wines">Skip to the wines</a>
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-q">
+  <div class="gate-in">
+    <img class="gate-crest" src="assets/img/crest.webp" width="180" height="180" alt="Miss Molly crest: an engraved Weimaraner in profile">
+    <h2 id="gate-q">Are you 18 or older?</h2>
+    <p>Miss Molly is a dog, so she can't check your ID. She can tell when people lie.</p>
+    <div class="gate-btns">
+      <button class="btn btn-foil" id="gate-yes" type="button">Yes, pop the cork</button>
+      <button class="btn btn-line" id="gate-no" type="button">Not yet</button>
+    </div>
+    <p class="gate-no" id="gate-msg" role="status"></p>
+  </div>
+</div>
+
+<canvas id="wine" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#top" aria-label="Môreson, back to top"><img src="assets/img/crest.webp" width="46" height="46" alt=""><span>Môreson</span></a>
+  <nav aria-label="Main">
+    <a href="#wines">Wines</a><a href="#molly">Miss Molly</a><a href="#farm">The farm</a>
+  </nav>
+  <a class="nav-order" href="#order">Order <span class="count" id="nav-count" hidden>0</span></a>
+</header>
+
+<main id="top">
+
+<section class="act hero" id="hero" data-act>
+  <div class="stage">
+    <div class="pour" id="pour" aria-hidden="true"><i id="mouth"></i><img src="assets/img/open.webp" width="384" height="1300" alt="" fetchpriority="high"></div>
+    <div class="hero-copy">
+      <h1 id="title"><span class="word">Môreson</span><span class="vh">, Franschhoek. Home of Miss Molly Cap Classique</span></h1>
+      <div class="hero-foot">
+        <p class="lede">Home of Miss Molly. Cap Classique from Franschhoek that refuses to take life too seriously.</p>
+        <div class="row"><a class="btn btn-foil" href="#order">Order a case</a><a class="btn btn-line" href="#wines">Meet the wines</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="act creed" id="creed" data-act>
+  <div class="stage">
+    <p class="creed-t" id="creed-t">Celebrate the big wins. Or open one after a long Tuesday. It tastes the same, which is the&nbsp;point.</p>
+  </div>
+</section>
+
+<section class="act trio" id="wines" data-act aria-label="The Miss Molly wines">
+  <div class="stage">
+    <div class="wine" data-w="0">
+      <div class="w-name"><h2>Bubbly</h2><p>Lemon, lime and a hint of pineapple, with biscuit underneath. A fine mousse and a refreshing finish.</p></div>
+      <img class="w-bottle" src="assets/img/bubbly.webp" srcset="assets/img/bubbly-s.webp 204w, assets/img/bubbly.webp 403w" sizes="(max-width:800px) 24vw, 22vw" width="403" height="1500" alt="Bottle of Miss Molly Bubbly Cap Classique Brut">
+      <div class="w-facts">
+        <dl><div><dt>Grape</dt><dd>Chardonnay</dd></div><div><dt>On the lees</dt><dd>12 months</dd></div><div><dt>Alcohol</dt><dd>12%</dd></div></dl>
+        <p class="price"><b>R1,539</b> for 12 bottles</p>
+        <button class="btn btn-foil" type="button" data-add="bubbly">Add a case</button>
+      </div>
+      <div class="words" aria-hidden="true"><i>lemon</i><i>lime</i><i>pineapple</i><i>biscuit</i></div>
+    </div>
+    <div class="wine" data-w="1">
+      <div class="w-name"><h2>Petit Rosé</h2><p>Ripe pomegranate, fresh strawberry and the slightest hint of orange peel. A delicate mousse that lingers.</p></div>
+      <img class="w-bottle" src="assets/img/rose.webp" srcset="assets/img/rose-s.webp 205w, assets/img/rose.webp 404w" sizes="(max-width:800px) 24vw, 22vw" width="404" height="1500" loading="lazy" alt="Bottle of Miss Molly Petit Rosé Cap Classique Brut">
+      <div class="w-facts">
+        <dl><div><dt>Grapes</dt><dd>Pinot Noir, Chardonnay</dd></div><div><dt>On the lees</dt><dd>12 to 18 months</dd></div><div><dt>Alcohol</dt><dd>12.5%</dd></div></dl>
+        <p class="price"><b>R1,539</b> for 12 bottles</p>
+        <button class="btn btn-foil" type="button" data-add="rose">Add a case</button>
+      </div>
+      <div class="words" aria-hidden="true"><i>pomegranate</i><i>strawberry</i><i>orange peel</i></div>
+    </div>
+    <div class="wine" data-w="2">
+      <div class="w-name"><h2>Blanc de Blancs</h2><p>Vintage 2021, all Chardonnay. A sharp citrus backbone with a crisp mineral finish.</p></div>
+      <img class="w-bottle" src="assets/img/blanc.webp" srcset="assets/img/blanc-s.webp 204w, assets/img/blanc.webp 403w" sizes="(max-width:800px) 24vw, 22vw" width="403" height="1500" loading="lazy" alt="Bottle of Miss Molly Blanc de Blancs 2021 Cap Classique">
+      <div class="w-facts">
+        <dl><div><dt>Grape</dt><dd>Chardonnay</dd></div><div><dt>On the lees</dt><dd>3 years</dd></div><div><dt>Alcohol</dt><dd>12%</dd></div></dl>
+        <p class="price"><b>R1,795</b> for 6 bottles</p>
+        <button class="btn btn-foil" type="button" data-add="blanc">Add a case</button>
+      </div>
+      <div class="words" aria-hidden="true"><i>citrus</i><i>mineral</i><i>crisp</i></div>
+    </div>
+  </div>
+</section>
+
+<section class="act cellar" id="cellar" data-act>
+  <div class="stage">
+    <canvas id="rack" aria-hidden="true"></canvas>
+    <div class="cellar-copy">
+      <h2>Then they lie in the dark.</h2>
+      <p class="months"><span id="months">36</span><em>months on the lees</em></p>
+      <ul class="leave">
+        <li data-m="12"><b>12</b> Bubbly is ready</li>
+        <li data-m="15"><b>12 to 18</b> Petit Rosé is ready</li>
+        <li data-m="36"><b>36</b> Blanc de Blancs, finally</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="scores" id="scores">
+  <div class="score">
+    <p class="big">93</p>
+    <div><h3>First out of 38</h3><p>Blanc de Blancs 2021 was the top-scoring wine in Winemag's Cap Classique Report 2025. The panel tasted blind.</p></div>
+  </div>
+  <div class="score">
+    <p class="big">91</p>
+    <div><h3>Best buy</h3><p>The same report named the Bubbly best quality for its price.</p></div>
+  </div>
+  <p class="src"><a href="https://winemag.co.za/wine/best/cap-classique-2025/" target="_blank" rel="noopener">Read the 2025 results at Winemag</a></p>
+</section>
+
+<section class="act molly" id="molly" data-act>
+  <div class="stage">
+    <picture><source media="(max-width:800px)" srcset="assets/img/tiara-900.webp"><img class="molly-photo" src="assets/img/tiara-wide.webp" width="2200" height="1320" loading="lazy" alt="A Weimaraner in a tiara beside a bottle of Miss Molly Bubbly on a pink tablecloth"></picture>
+    <div class="molly-shade"></div>
+    <svg class="iris" id="iris" viewBox="-1000 -1000 2000 2000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">{{IRIS}}</svg>
+    <img class="molly-crest" src="assets/img/crest.webp" width="600" height="600" loading="lazy" alt="">
+    <div class="molly-copy">
+      <h2>The dog on the label is&nbsp;real.</h2>
+      <p>Miss Molly was the farm's silver-coated, green-eyed Weimaraner. Her personality got so large that the family gave her a range of wines.</p>
+    </div>
+  </div>
+</section>
+
+<section class="record" id="record">
+  <h2>Extracts from her record</h2>
+  <div class="rec-grid">
+    <figure class="rec-a"><div class="frame"><picture><source media="(max-width:800px)" srcset="assets/img/bed-900.webp"><img src="assets/img/bed-1800.webp" width="1800" height="1800" loading="lazy" alt="A Weimaraner in a pink sleep mask lying on a red-striped bed among wine bottles"></picture></div></figure>
+    <div class="rec-list">
+      <p><b>Landscaping.</b> Metre-deep holes, no planning permission.</p>
+      <p><b>Theft.</b> Steak, taken from the kitchen counter.</p>
+      <p><b>Trespass.</b> Other people's beds, most mornings.</p>
+      <p><b>July 2011.</b> Rushed to the vet at 10 at night. Tried to eat the vet three times. The vet was a fan of her wines. Diagnosis: Garbage Disease.</p>
+      <p class="from">All reported by the farm, on the farm's own blog.</p>
+    </div>
+    <figure class="rec-b"><div class="frame"><picture><source media="(max-width:800px)" srcset="assets/img/chess-900.webp"><img src="assets/img/chess-1800.webp" width="1800" height="1800" loading="lazy" alt="A Weimaraner in a crystal necklace sitting on a chessboard floor among bottles of Petit Rosé"></picture></div></figure>
+  </div>
+</section>
+
+<section class="guide" id="guide">
+  <div class="guide-board" aria-hidden="true"></div>
+  <div class="guide-in">
+    <h2>Every bottle puts R1 towards training a guide dog.</h2>
+    <p>For each bottle of Miss Molly you buy, the farm gives R1 to the South African Guide-Dogs Association. A case of 12 is R12 and a very good excuse.</p>
+    <a class="link" href="https://guidedog.org.za/" target="_blank" rel="noopener">About the Guide-Dogs Association</a>
+  </div>
+</section>
+
+<section class="act dawn" id="farm" data-act>
+  <div class="stage">
+    <div class="sky sky-1"></div><div class="sky sky-2"></div><div class="sky sky-3"></div>
+    <div class="sun" id="sun"><svg viewBox="-500 -500 1000 1000" aria-hidden="true">{{RAYS}}</svg><i></i></div>
+    <svg class="land" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">{{LAND}}</svg>
+    <div class="dawn-copy">
+      <h2><span>Môre son</span></h2>
+      <p>Afrikaans for morning sun.</p>
+    </div>
+  </div>
+</section>
+
+<section class="farm" id="story">
+  <div class="farm-lead">
+    <h2>One valley, three generations, one run-down shed.</h2>
+    <div>
+      <p>Nikki Friedman's grandfather, known to everyone as Papa, bought the farm in Franschhoek. He later sold it to his son Richard, who stopped sending the grapes to the co-op and turned a run-down shed into a winery.</p>
+      <p>The first winemaking team was Richard, his wife, and Klaas the gardener.</p>
+    </div>
+  </div>
+  <div class="strip" id="strip">
+    <figure><img src="assets/img/track-900.webp" srcset="assets/img/track-900.webp 900w, assets/img/track-1600.webp 1600w" sizes="(max-width:800px) 80vw, 46vw" width="900" height="675" loading="lazy" alt="Farm track between the vineyards with the sun coming over the mountain"><figcaption>The farm track, winter 2015</figcaption></figure>
+    <figure class="tall"><img src="assets/img/walk-960.webp" width="960" height="1280" loading="lazy" alt="Someone walking two dogs down a sandy road between the vines"><figcaption>Walking the dogs, December 2015</figcaption></figure>
+    <figure><img src="assets/img/harvest-1024.webp" width="1024" height="768" loading="lazy" alt="Crates of green grapes on a trailer at harvest, with mountains behind"><figcaption>Harvest, January 2016</figcaption></figure>
+    <figure><img src="assets/img/picker-1024.webp" width="1024" height="768" loading="lazy" alt="A picker with a crate of grapes in a sunlit vineyard row"><figcaption>Picking starts early, harvest 2016</figcaption></figure>
+  </div>
+  <div class="gates">
+    <h2>The gates are closed. The wine gets&nbsp;out.</h2>
+    <p>The farm has been closed to the public since 2020, so there is no tasting room and no restaurant. What there is: full cases, sent to your door anywhere in South Africa.</p>
+  </div>
+</section>
+
+<section class="order" id="order">
+  <div class="order-photo"><picture><source media="(max-width:800px)" srcset="assets/img/lineup-900.webp"><img src="assets/img/lineup-1800.webp" width="1800" height="1800" loading="lazy" alt="A delighted Weimaraner in a tiara behind a row of twelve bottles of Miss Molly Bubbly"></picture></div>
+  <div class="order-in">
+    <h2>Fill the car boot. From the&nbsp;couch.</h2>
+    <form id="box" aria-label="Build your order">
+{{ROWS}}
+      <div class="sum">
+        <p class="sum-t"><span id="sum-n">No cases yet</span><b id="sum-r">R0</b></p>
+        <p class="sum-d" id="sum-d" role="status">Add a case and the dogs get something too.</p>
+        <a class="btn btn-foil btn-wide" id="checkout" href="https://moreson.co.za/collections/all" target="_blank" rel="noopener">Browse the shop</a>
+        <p class="fine">You pay on moreson.co.za. Shipping is worked out at checkout. Prices checked on 19 December 2026.</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <img src="assets/img/logo.webp" width="594" height="196" loading="lazy" alt="Miss Molly">
+  <div class="foot-g">
+    <p>Môreson, Franschhoek Wine Valley, South Africa.<br>Closed to the public. Open to your questions.</p>
+    <p><a href="https://moreson.co.za/pages/contact-us" target="_blank" rel="noopener">Send a message</a><br><a href="https://moreson.co.za/collections/all" target="_blank" rel="noopener">Online shop</a></p>
+    <p><a href="https://www.instagram.com/moresonwinefarm" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/moreson" target="_blank" rel="noopener">Facebook</a></p>
+  </div>
+  <p class="law">Not for sale to persons under the age of 18. Drink responsibly. Don't drink and drive.</p>
+</footer>
+
+<script src="assets/js/gsap.min.js" defer></script>
+<script src="assets/js/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/lenis.min.js" defer></script>
+<script src="assets/js/wine.js?v={{V}}" defer></script>
+<script src="assets/js/site.js?v={{V}}" defer></script>
+</body>
+</html>

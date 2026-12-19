@@ -1,0 +1,4 @@
+shots/
+_dev/raw/
+_dev/__pycache__/
+_dev/p1.py
