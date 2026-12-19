@@ -2,3 +2,8 @@ shots/
 _dev/raw/
 _dev/__pycache__/
 _dev/p1.py
+_dev/crawl.py
+_dev/dl.py
+_dev/arts.py
+_dev/txt.py
+_dev/p.py
